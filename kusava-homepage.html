@@ -1,0 +1,330 @@
+
+You are an expert UI/UX designer specializing in SaaS and fintech web products. Create a complete, fully animated and interactive website for Kusava — an analytics and automation platform — ready to be imported into Instant and published.
+
+**1. Brand Information**
+
+Name: Kusava
+Tagline: "Smart Finance Solutions Built for Bold, Modern Pioneers"
+Tone of voice: Intelligent, modern, confident, data-driven, innovative. Professional but not stiff — approachable tech leadership.
+
+Color Palette:
+- Primary: #0D1B3E (deep navy — dominant background and structural color)
+- Accent: #00B4D8 (electric cyan — CTAs, highlights, interactive elements)
+- Supporting Gold: #EAA701 (warm amber gold — secondary highlights, badges, stat numbers, warning states, premium accents)
+- Secondary: #FFFFFF (pure white — text and surface contrast)
+- Supporting dark: #060F24 (near-black navy — hero backgrounds, depth layers)
+- Muted: #8FA3BF (soft slate — body text, secondary labels)
+
+Color Usage Rules:
+- Cyan (#00B4D8) is the primary interactive color — buttons, hover borders, active states, progress lines, animated strokes.
+- Gold (#EAA701) is the secondary accent — used for stat numbers in the impact strip, badge labels, step numbers in the How It Works section, case study tags, pricing highlights, and any element that needs warmth or premium signalling without competing with cyan.
+- Navy (#0D1B3E) is the base — backgrounds, cards, nav, footer.
+- Never use cyan and gold on the same element simultaneously. They work in alternating sections to create visual rhythm — one section leads with cyan, the next with gold.
+- Gold works especially well on dark navy backgrounds where it reads as premium and authoritative.
+- Slate (#8FA3BF) is strictly for secondary body copy and disabled states.
+
+Typography:
+- Headings: Poppins Bold / SemiBold
+- Body text: Inter Regular / Light
+
+Logo: Kusava logo — circular swoosh icon in navy and cyan, plus "KUSAVA" wordmark in deep navy. Use SVG with transparent background. Place top-left in nav and centered in footer.
+
+Visual style: Clean fintech-meets-motion design. Dark navy base, electric cyan and warm gold accents in alternating rhythm, fluid scroll-driven animations, data visualization motifs (particle meshes, animated charts, node graphs). Every section should feel alive — nothing is static. Aesthetic references: Mercury.com editorial confidence, Ramp.com metric-led density, Voxr.ai bold stat display, Bima.framer.media pain-point storytelling.
+
+---
+
+**2. Structure and Navigation**
+
+Main menu: Home · Solutions (dropdown: Cascade, Currents) · Why Kusava · Resources · Partners · FAQs · About Us · Contact
+
+Secondary header (top right): Log In (ghost button) · Book a Demo (cyan filled button)
+
+Navigation behavior: Transparent on page load. After 80px of scroll, background transitions to rgba(13,27,62,0.95) with blur(12px) backdrop filter, height compresses from 80px to 60px, logo scales to 85%. Transition duration 0.3s. A 2px cyan scroll progress bar sits at the very top of the viewport, filling left to right as the user scrolls the full page.
+
+Footer: Legal links (Terms and Conditions, Privacy Policy, Legal Notice) · Contact · Address: Wellesley Hills, MA 02481, United States · Social media: LinkedIn, X/Twitter
+
+---
+
+**3. Pages to Create**
+
+**Page 1 — Home**
+
+Hero Section:
+- Background: Dark navy (#0D1B3E) with an animated particle mesh — 120 dots (desktop) / 40 dots (mobile) in cyan and white, slowly drifting and connecting like a live data network. On page load, particles disperse outward from center then slowly reform into a network — dispersion effect on entry.
+- Scroll-scrubbed video hero (Mercury-style): As the user scrolls through the first 100vh, a product walkthrough video plays forward frame by frame controlled entirely by scroll position. The video shows an invoice arriving → auto-captured by Cascade → AI-coded → routed for approval → paid. Zero scroll = frame 0. Full scroll = completed workflow. Built with GSAP ScrollTrigger pinned to a 200vh scroll container.
+- Headline (Poppins Bold): "Stop Drowning in Invoices. Start Running Finance."
+- Sub-headline (Inter Light): Kusava automates your entire AP workflow and delivers real-time financial insight — so your team stops firefighting and starts making decisions.
+- CTA button: "Book a Demo" — cyan background, black text, rounded, shimmer sweep animation looping every 3s.
+- Scroll indicator: Animated downward chevron pulsing opacity 1→0.3→1 on 1.5s loop.
+
+Impact Stats Strip (directly below hero):
+- Full-width horizontal band, dark navy background, subtle 1px gold (#EAA701) border top and bottom — gold border signals premium authority on first scroll.
+- 4 stats displayed in large Poppins Bold, gold (#EAA701) numerals, white labels:
+  - 80% — Reduction in manual AP processing time
+  - 30 Days — Full implementation, guaranteed
+  - 100% — Of invoices reviewed automatically
+  - Zero — Manual journal entries with ERP sync
+- Each number counts up from 0 when strip enters viewport, duration 1.4s, triggered by Intersection Observer.
+- Note: this is the primary use case for gold in the UI — large, bold, authoritative numbers on dark navy read as premium and trustworthy.
+
+"Does This Sound Familiar?" Section (Bima-style pain mapping):
+- 2x2 grid of pain point cards, dark background.
+- Card 1: "Your finance team spends more time on data entry than strategy"
+- Card 2: "You don't know your cash position until the month is already over"
+- Card 3: "Vendor invoices sit in email chains waiting for someone to approve"
+- Card 4: "You're paying for 4 different finance tools that don't talk to each other"
+- On hover: card border traces itself in cyan using SVG stroke-dashoffset animation, 0.5s. A line "Kusava solves this →" slides up from the card bottom in gold (#EAA701) text — the gold here signals resolution and action.
+- Below the grid, centered: "Kusava fixes all of this. In one platform." — Poppins SemiBold, white.
+
+Solutions Spotlight — Cascade (editorial split layout):
+- Left: Poppins Bold headline "Your AP Team Just Got a Superpower" + feature list. Each bullet slides in from the left with 0.05s stagger delay on scroll entry. Bullet point markers rendered in gold (#EAA701) — a deliberate shift from cyan to signal this is a product-specific section with premium value.
+- Right: Product UI mockup (dashboard screenshot or animated SVG of invoice processing flow). Parallax — scrolls at 0.7× page speed.
+- Features: AI invoice absorption via email, auto vendor setup, approval routing, PO matching, bulk invoice imports, live invoice tracking, intelligent payment scheduling, vendor dashboard, early payment discounts.
+- CTA link: "Discover Cascade Features →" — gold colored link text with cyan underline on hover.
+
+Solutions Spotlight — Currents (animated chart reveal):
+- Full-width dark section. Background: animated SVG line chart drawing itself left to right on scroll entry. Cyan lines on near-black navy.
+- Left: Animated dashboard mockup with number counters ticking upward on entry. Counter numbers render in gold (#EAA701).
+- Right: Headline "Real-Time Insight. Zero Spreadsheets." + benefit list.
+- CTA link: "Explore Currents Analytics →"
+
+How Kusava Works (Voxr-style numbered steps):
+- 5 horizontal steps on desktop, vertical accordion on mobile.
+- Step numbers rendered in gold (#EAA701), large Poppins Bold — 01, 02, 03, 04, 05. This is the second major use of gold, reinforcing sequence and premium progression.
+- Step 1 — Connect: Link your ERP in 5 minutes. QuickBooks, NetSuite, Xero, Sage, Workday, Oracle.
+- Step 2 — Onboard: Upload your spend policy, configure approval workflows, issue first card in 1 minute.
+- Step 3 — Automate: AI captures invoices, codes transactions, enforces policy, routes approvals.
+- Step 4 — Pay: Validated spend paid via ACH, card, check, or wire. Zero fees on domestic ACH.
+- Step 5 — Analyse: Real-time dashboards sync automatically. Month-end close becomes a formality.
+- Interaction: As user scrolls through steps, active step number enlarges and the gold numeral briefly pulses brighter. The thin connecting line between steps fills with cyan as each step activates.
+
+Social Proof Ticker (Bima-style infinite scroll):
+- Full-width looping horizontal strip. Dark navy background, white text, slow-medium left-to-right movement.
+- Separator between quotes: a small gold (#EAA701) diamond or dot — subtle but adds premium texture to the strip.
+- Quotes: "Invoice processing time dropped by 50% in the first month — CFO, Retail Group" | "We replaced 3 separate finance tools with Kusava — Controller, Tech Company" | "Real-time dashboards changed how our leadership team makes decisions — CEO, Logistics Firm"
+- Pauses on hover, resumes on mouse-leave.
+
+Competitor Comparison Table (Ramp-style):
+- Headline: "Everything. One Platform. No Stitching."
+- Table columns: Feature · Kusava · Legacy AP Tools · Spreadsheets
+- Rows: AI Invoice Capture · Real-Time Dashboards · Automated Approval Routing · ERP Sync · Vendor Management · Implementation Time
+- Kusava column: cyan left border, subtle cyan background tint, checkmarks in cyan. Header cell of Kusava column: gold (#EAA701) text label — distinguishes it as the recommended option without being aggressive.
+- Other columns: muted slate crosses.
+
+Case Study Cards (Bima-style metric-embedded):
+- 3 cards horizontal row.
+- Industry/type tags on each card rendered in gold (#EAA701) on a dark navy pill background — gold tags signal real-world proof and credibility.
+- Card 1: [Finance · Enterprise] "AI automation cut invoice processing time by 80% for a mid-market finance firm"
+- Card 2: [SaaS · Growth Stage] "Real-time dashboards reduced month-end close from 10 days to 2"
+- Card 3: [Retail · Multi-Entity] "Replaced 3 AP tools with Kusava. Saved $120K in year one"
+- On hover: card lifts 6px, cyan border traces the card perimeter in 0.6s, "Read Case Study →" slides up in gold text from bottom.
+
+FAQ Preview:
+- Top 3 questions in expandable accordion. Panel expands 0.35s ease. Chevron rotates 180° on open, chevron color is gold (#EAA701) — a small but consistent detail tying gold to interactive affordance in content sections.
+
+Final CTA Section:
+- Full-width. Dark navy to near-black gradient. Subtle radial glow at center — split between a faint cyan bloom and an even fainter gold bloom, creating a sense of depth and warmth together.
+- Headline (Poppins Bold, 56px): "Your Finance Team Deserves Better Tools."
+- Sub: "Book a 30-minute demo and see Kusava automate your entire AP workflow live."
+- CTA: "Book a Demo" — large, cyan, black text, shimmer sweep on loop.
+- Secondary line: "No credit card. No commitment. Full implementation in 30 days." — rendered in gold (#EAA701) to make the reassurance feel premium rather than generic.
+
+---
+
+**Page 2 — Solutions: Cascade**
+
+- Hero: Animated blueprint grid background. Product name "Cascade" enters with text dispersion effect.
+- Feature grid: Cards with icon, feature name, short description. Stagger-children scale-up entrance. On hover: card flips 180° on Y-axis revealing description on back, 0.5s.
+- Feature category labels above groups of features: rendered in gold (#EAA701) — e.g. "Vendor Management", "Payment Processing", "Approval Workflows" — to create visual hierarchy within the feature list.
+- Full feature list: Approver trail and invoice logging · Auto vendor setup and registration · Vendor regulatory compliance · Supply chain due diligence · Vendor payment terms and setup · AI invoice absorption via email · Bulk invoice imports · Early payment discount · Multiple payment method integration · Vendor management and self-service · Live invoice tracking · Flexible line-item management · Customizable accounting codes · Vendor-specific deductions · Intelligent payment scheduling · Pay-when-paid · Dynamic approval workflow · Real-time approval visibility · Delegation of authority
+- CTA: "Discover Cascade Features"
+
+---
+
+**Page 3 — Solutions: Currents**
+
+- Hero: Live animated chart lines drawing left to right on load. Cyan lines on dark navy. Dashboard mockup parallax at 0.6× scroll speed.
+- Stat callouts: large numbers in gold (#EAA701) for emphasis — same treatment as the homepage stats strip.
+- Benefits: Make reporting crystal clear for strategic decisions · Turn raw data into action-ready intelligence · Spot trends and seize opportunities · Unify data into a single intuitive view
+- Chart/graph placeholders: bars grow upward, lines draw left to right, viewport-triggered.
+- CTA: "Explore Currents Analytics"
+
+---
+
+**Page 4 — Why Kusava**
+
+- Before/After split screen wipe: Left (Chaotic Workplace) desaturated, right (Kusava Workplace) in full navy and cyan. Cyan divider line glows as it wipes across.
+- Ecosystem diagram: SVG node graph animates on entry. Nodes pulse on 3s loop. On hover: connected lines highlight cyan, connected nodes enlarge. Central node (Kusava hub) is highlighted in gold (#EAA701) to visually position Kusava as the connective core of the ecosystem.
+- Audience cards: Owners · Businesses with Employees · Businesses with Vendors. Click to expand, 0.4s ease. Active card gets a gold left border accent to signal selection.
+- Value props: Plan · Execute · Report — icon color for each is gold (#EAA701), body text white.
+
+---
+
+**Page 5 — About Us**
+
+- Mission statement: Apple-style scroll text effect, each word reaches full opacity in sequence as user scrolls.
+- Team cards: stagger fade-up. Hover overlay slides up with name, role, LinkedIn.
+- Company values icons: rendered in gold (#EAA701) — consistent with the Why Kusava icon treatment.
+- Location map: Wellesley Hills, MA, fades in on scroll.
+
+---
+
+**Page 6 — Contact**
+
+- Headline: "Ready to Get Started?"
+- Form fields: Focus triggers label float + cyan border.
+- Active form field label color: gold (#EAA701) when a field has been filled and is valid — signals completion and positive reinforcement.
+- Submit button: Spinner → checkmark bounce.
+- Embedded Google Maps.
+
+---
+
+**Page 7 — Resources / Blog**
+
+- 3-column grid, stagger fade-up on scroll.
+- Article category tags: gold (#EAA701) text on dark navy pill — consistent with case study tag treatment.
+- On hover: image zooms, title turns cyan, read-time badge slides in.
+- Article page: hero image, title, author, content, inline CTA "Book a Demo"
+
+---
+
+**Page 8 — Partners**
+
+- Partner logo grid, fade-up stagger.
+- "Become a Partner" CTA section — CTA button in gold (#EAA701) background with dark navy text, as a deliberate variation from the standard cyan CTA to signal a different type of conversion action (partnership vs. product demo).
+
+---
+
+**Page 9 — FAQs**
+
+- Expandable accordion, 0.35s ease, chevrons in gold (#EAA701).
+- Category filter tabs: General · Cascade · Currents · Pricing. Active tab: gold underline + gold text.
+
+---
+
+**Page 10 — Legal Pages**
+
+- Terms and Conditions
+- Privacy Policy
+- Legal Notice
+
+---
+
+**4. Global Animation System**
+
+Entrance animations (scroll-triggered via Intersection Observer):
+- fade-up: opacity 0→1, translateY 40px→0, duration 0.7s, ease-out.
+- fade-in: opacity 0→1, duration 0.6s.
+- stagger-children: each child fires fade-up with 0.1s delay increments.
+- slide-in-left / slide-in-right: translateX ±80px→0, opacity 0→1.
+- scale-up: scale 0.92→1, opacity 0→1.
+
+Hover states (universal):
+- Cards: translateY -6px, box-shadow 0 20px 48px rgba(0,180,216,0.15), border to cyan, 0.25s ease.
+- Buttons (cyan): lightens 10%, scale(1.02), glow rgba(0,180,216,0.4).
+- Buttons (gold): lightens 10%, scale(1.02), glow rgba(234,167,1,0.35).
+- Nav links: cyan underline slides from left, 0→100%, 0.2s.
+- Images: scale(1.03), 0.4s ease.
+
+Page transitions: Navy overlay sweeps from bottom (0.4s), content fades, new content fades in, overlay sweeps out upward. Handled by Barba.js.
+
+Loading screen: Kusava logo SVG fragments converge into full logo over 1s. "KUSAVA" wordmark types in letter by letter. Then page reveals.
+
+Custom cursor (desktop only): 10px navy dot plus 32px cyan trailing ring, 80ms lag. On hover over cyan CTAs: ring expands to 56px, cyan fill. On hover over gold CTAs or gold elements: ring tints to rgba(234,167,1,0.3) — cursor adapts to the accent color of whatever it's hovering.
+
+---
+
+**5. Dispersion and Signature Animations**
+
+Hero particle dispersion: Particles begin clustered, explode outward, slowly reform into network mesh. Duration 2.5s.
+
+Logo assembly: SVG fragments converge over 1s. Wordmark types in after.
+
+Product name reveal (Cascade / Currents pages): Letters start scattered, snap together with spring easing, 0.8s.
+
+Before/After wipe (Why Kusava): Cyan divider wipes across screen, replacing chaotic workspace with Kusava workspace.
+
+Node graph assembly (ecosystem diagram): Nodes drop in, connections draw between them. Central Kusava node pulses gold on entry, then settles.
+
+---
+
+**6. Scroll-Specific Interactions**
+
+- Scroll-scrubbed video: GSAP ScrollTrigger, pinned to 200vh container.
+- Parallax layers: Particles at 0.3× · Headlines at 0.85× · Mockup images at 0.7×.
+- Scroll progress bar: 2px cyan line at top of viewport, width 0→100%.
+- Section reveal: 100px pre-trigger, background shifts subtly from deep navy to slightly lighter navy.
+- Sticky nav compression: Transparent → rgba(13,27,62,0.95) blur(12px), 80px→60px after 80px scroll.
+
+---
+
+**7. Micro-interactions Reference Table**
+
+| Element | Trigger | Animation |
+|---|---|---|
+| Logo (nav) | Hover | Swoosh rotates 15° and bounces back |
+| Nav CTA "Book a Demo" | Hover | Cyan sweeps in from left |
+| Solution cards | Hover | Cyan border traces card perimeter 0.6s |
+| Feature icons | Hover | Rotates 360°, glows cyan |
+| Pain point cards | Hover | Cyan border trace + gold "Kusava solves this →" slides up |
+| FAQ accordion | Click | Panel expands, gold chevron flips 180° |
+| How it Works steps | Scroll | Gold numeral pulses, cyan connector fills |
+| Stats strip | Scroll into view | Gold numbers count up from 0, 1.4s |
+| Social proof ticker | Hover | Ticker pauses, resumes on mouse-leave |
+| Form input | Focus | Label floats, border turns cyan, filled label turns gold |
+| Submit button | Click | Spinner → checkmark bounce |
+| Case study cards | Hover | Lifts 6px, cyan border traces, gold CTA slides up |
+| Blog cards | Hover | Image zooms, title turns cyan, gold tag visible |
+| Team cards | Hover | Overlay slides up with name and LinkedIn |
+| Partners CTA | Hover | Gold button lightens, glow rgba(234,167,1,0.35) |
+| FAQ tab active | Click | Gold underline + gold text |
+| Ecosystem central node | Load | Pulses gold on entry, settles to steady glow |
+| Cursor on gold elements | Move | Ring tints to gold rgba(234,167,1,0.3) |
+| Page load | — | Logo assembles, particles disperse and reform |
+
+---
+
+**8. Mobile Adaptations**
+
+- Particle field: 40 particles, slower drift.
+- Scroll-scrubbed video: replaced with autoplay muted looping video.
+- Parallax: disabled.
+- Page transitions: fade-only.
+- Custom cursor: disabled.
+- Hover states convert to tap states.
+- Stagger delays reduced by 50%.
+- Navigation: burger menu, full-screen overlay, links stacked vertically.
+- Cards: single column.
+
+---
+
+**9. Performance and Technical Constraints**
+
+- Scroll animations: Intersection Observer API only.
+- Particle system: Canvas 2D, 120 desktop / 40 mobile.
+- Animation library: GSAP with ScrollTrigger. CSS transitions for simple hover states.
+- Page transitions: Barba.js.
+- Video: lazy loaded, muted, preload metadata only.
+- Images: lazy loaded with blur placeholder.
+- prefers-reduced-motion: all animations disabled, content appears instantly.
+- CSS animations: transforms and opacity only — GPU accelerated.
+- ERP integrations referenced: QuickBooks, NetSuite, Xero, Sage Intacct, Workday, Oracle.
+
+---
+
+**10. Frame Names for Instant Export**
+
+page/Home · page/Cascade · page/Currents · page/WhyKusava · page/About · page/Contact · page/Resources · page/Article · page/Partners · page/FAQs · page/Terms · page/Privacy · page/Legal
+
+---
+
+**11. Figma and Build Constraints**
+
+- Global color styles: Navy #0D1B3E · Cyan #00B4D8 · Gold #EAA701 · Near-black #060F24 · Slate #8FA3BF · White #FFFFFF
+- Color rhythm rule: cyan-led sections and gold-led sections alternate throughout the page — never both on the same element, always creating visual contrast and rhythm between sections.
+- Global text styles: Poppins Bold 56/48/36/28/22px for headings · Inter Regular/Light 18/16/14px for body
+- Auto Layout on all sections for Instant compatibility
+- Separate frames per section for granular Instant export
+- Full-width sections optimized for 1440px, 1024px, 768px, 375px breakpoints
+- Reserved space for promo badges, notification banners, and multi-language toggle (EN/FR)
+- Logo: SVG with transparent background, navy-on-white and white-on-navy versions
